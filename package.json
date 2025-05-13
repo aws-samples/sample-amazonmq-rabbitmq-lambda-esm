@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@cdklabs/cdk-amazonmq": "^0.1.4",
-    "aws-cdk-lib": "2.185.0",
+    "aws-cdk-lib": "2.195.0",
     "cdk-nag": "^2.35.51",
     "constructs": "^10.4.2",
     "rabbitmq-client": "^5.0.2"

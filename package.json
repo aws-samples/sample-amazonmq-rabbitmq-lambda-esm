@@ -1,0 +1,31 @@
+{
+  "name": "amazonmq-rabbitmq-lambda-esm",
+  "version": "0.1.0",
+  "bin": {
+    "amazonmq-rabbitmq-lambda-esm": "bin/amazonmq-rabbitmq-lambda-esm.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "cdk": "cdk"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.772.0",
+    "@types/jest": "^29.5.14",
+    "@types/node": "22.13.10",
+    "aws-cdk": "2.1005.0",
+    "esbuild": "^0.25.1",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.6",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.8.2"
+  },
+  "dependencies": {
+    "@cdklabs/cdk-amazonmq": "^0.1.4",
+    "aws-cdk-lib": "2.185.0",
+    "cdk-nag": "^2.35.51",
+    "constructs": "^10.4.2",
+    "rabbitmq-client": "^5.0.2"
+  }
+}
